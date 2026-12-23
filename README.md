@@ -54,14 +54,30 @@
   </tr>
 </table>
 
-<!-- =================== BENTO ROW 4: TECH STACK ==================== -->
+<!-- ==================== BENTO ROW 4: EXPANDED CYBER & DEV ARSENAL ==================== -->
 <div align="center">
 
-### Tech & Security Arsenal
+### Tech, Recon & Security Arsenal
 
-<img src="https://img.shields.io/badge/Parrot_OS-15E0ED?style=for-the-badge&logo=parrotsecurity&logoColor=0b0f19" alt="Parrot OS" />
-<img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" />
-<img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite" />
+#### OSINT & Attack Surface Intelligence
+<img src="https://img.shields.io/badge/Maltego-0b0f19?style=for-the-badge&logo=data:image/svg+xml;base64,&labelColor=1f6feb&color=0b0f19" alt="Maltego" />
+<img src="https://img.shields.io/badge/SpiderFoot-OSINT_Automation-0b0f19?style=for-the-badge&labelColor=f97316" alt="SpiderFoot" />
+<img src="https://img.shields.io/badge/Shodan-Device_Search-0b0f19?style=for-the-badge&logo=shodan&logoColor=ef4444&labelColor=0b0f19" alt="Shodan" />
+<img src="https://img.shields.io/badge/Censys-Internet_Atlas-0b0f19?style=for-the-badge&labelColor=1f6feb" alt="Censys" />
+<img src="https://img.shields.io/badge/theHarvester-Footprinting-0b0f19?style=for-the-badge&labelColor=0ea5e9" alt="theHarvester" />
+<img src="https://img.shields.io/badge/Recon--ng-Framework-0b0f19?style=for-the-badge&labelColor=334155" alt="Recon-ng" />
+<img src="https://img.shields.io/badge/Amass-DNS_Mapping-0b0f19?style=for-the-badge&labelColor=1e293b" alt="Amass" />
+<img src="https://img.shields.io/badge/Subfinder-Subdomains-0b0f19?style=for-the-badge&labelColor=0f172a" alt="Subfinder" />
+
+#### Network, Packet & Offensive Security
+<img src="https://img.shields.io/badge/Nmap-Network_Scanner-0b0f19?style=for-the-badge&labelColor=1f6feb" alt="Nmap" />
+<img src="https://img.shields.io/badge/Wireshark-Packet_Analysis-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
+<img src="https://img.shields.io/badge/Burp_Suite-Web_&_API-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite" />
+<img src="https://img.shields.io/badge/Parrot_OS-Security_Linux-15E0ED?style=for-the-badge&logo=parrotsecurity&logoColor=0b0f19" alt="Parrot OS" />
+<img src="https://img.shields.io/badge/Kali_Linux-Red_Team-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" />
+<img src="https://img.shields.io/badge/OWASP_API-Security-0b0f19?style=for-the-badge&logo=owasp&logoColor=38bdf8" alt="OWASP" />
+
+#### Languages, Systems & Stack
 <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
@@ -71,8 +87,6 @@
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 
 </div>
-
----
 
 <div align="center">
   <sub>Dashboard crafted by <b>AKM JOBAIR</b> • <code>#0b0f19</code> Dark Glass Edition</sub>
