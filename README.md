@@ -54,7 +54,7 @@
   </tr>
 </table>
 
-<!-- ==================== BENTO ROW 4: TECH STACK ==================== -->
+<!-- =================== BENTO ROW 4: TECH STACK ==================== -->
 <div align="center">
 
 ### Tech & Security Arsenal
